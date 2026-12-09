@@ -2,6 +2,7 @@
 
 **Aplicación académica Java con interfaz web para administrar alumnos, cursos, inscripciones y programas descargables.**
 
+![Tecnología · Java + SQL Server](https://img.shields.io/badge/Tecnolog%C3%ADa-Java%20%2B%20SQL%20Server-34465A?style=flat-square)
 [![Repositorio](https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github)](https://github.com/GermanBartoli/UTN-Academy)
 
 [Empezar](#primeros-pasos) · [Mapa del repositorio](#mapa-del-repositorio) · [Autoría](#autoría-de-esta-documentación)
